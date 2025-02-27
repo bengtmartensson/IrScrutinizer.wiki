@@ -24,7 +24,7 @@ For anyone familiar with the IR signals, the program is believed to be intuitive
 
 Next picture shows the program immediately after startup.
 
-[[Image:irscrutinizer_startup.png]]
+[[irscrutinizer_startup.png]]
 
 In the upper row, there are six pull-down menus, named '''File, Edit, Actions, Options, Tools''', and '''Help'''. Their usage is believed to be mainly self explanatory.
 
