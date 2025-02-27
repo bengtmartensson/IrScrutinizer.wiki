@@ -1,0 +1,10 @@
+Welcome to the IrScrutinizer wiki!
+
+This is, at least presently, purely experimental.
+
+
+==Tutorals== 
+*[[IrScrutinizer Tutoral]]
+
+==External links==
+*[http://www.harctoolbox.org Project home page]
