@@ -6,5 +6,9 @@ This is, at least presently, purely experimental.
 ==Tutorals== 
 *[[IrScrutinizer Tutoral]]
 
+==Documentation==
+*[[IRP Notation]]
+*[[Importing Foreign IR Remotes in RemoteMaster]]
+
 ==External links==
 *[http://www.harctoolbox.org Project home page]
