@@ -8,7 +8,8 @@ This is, at least presently, purely experimental.
 
 ==Documentation==
 *[[IRP Notation]]
-*[[Importing Foreign IR Remotes in RemoteMaster]]
+*[[Glossary]]
+*[[Pronto Hex]]
 
 ==External links==
 *[http://www.harctoolbox.org Project home page]
